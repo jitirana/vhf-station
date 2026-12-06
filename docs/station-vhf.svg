@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1080" width="1400" height="1080" font-family="Arial, Helvetica, sans-serif" font-size="14">
+<title>VHF station wiring</title>
+<rect width="1400" height="1080" fill="#ffffff"/>
+<text x="700.0" y="40" text-anchor="middle" font-size="21" font-weight="bold">2 m VHF station: UV-5R + Mirage B23A + S-360-12 + LPF + antenna</text>
+<text x="700.0" y="64" text-anchor="middle" font-size="13" fill="#55606e">Black = coax (RF).  Red/black pairs = 13.8 V DC.  Green = ground.  UV-5R always on LOW (1 W) when the Mirage is in line.</text>
+<rect x="60" y="380" width="180" height="90" rx="8" fill="#e6f0fb" stroke="#1f5fa8" stroke-width="2"/>
+<text x="150.0" y="408" text-anchor="middle" font-weight="bold" font-size="15">Baofeng UV-5R</text>
+<text x="150.0" y="428" text-anchor="middle" font-size="12">power: LOW (1 W)</text>
+<text x="150.0" y="445" text-anchor="middle" font-size="12" fill="#55606e">SMA female on the radio</text>
+<rect x="340" y="380" width="200" height="90" rx="8" fill="#fff4e0" stroke="#b46900" stroke-width="2"/>
+<text x="440.0" y="408" text-anchor="middle" font-weight="bold" font-size="15">Mirage B23A</text>
+<text x="440.0" y="428" text-anchor="middle" font-size="12">switch: FM, POWER ON</text>
+<text x="440.0" y="445" text-anchor="middle" font-size="12" fill="#55606e">PREAMP optional</text>
+<rect x="640" y="380" width="170" height="90" rx="8" fill="#eef7ee" stroke="#2f7d4f" stroke-width="2"/>
+<text x="725.0" y="408" text-anchor="middle" font-weight="bold" font-size="15">2 m LPF</text>
+<text x="725.0" y="428" text-anchor="middle" font-size="12">the filter you build</text>
+<text x="725.0" y="445" text-anchor="middle" font-size="12" fill="#55606e">docs: lpf-2m</text>
+<rect x="890" y="380" width="170" height="90" rx="8" fill="#f1ecfa" stroke="#6d3fc0" stroke-width="2"/>
+<text x="975.0" y="408" text-anchor="middle" font-weight="bold" font-size="15">SWR / power</text>
+<text x="975.0" y="428" text-anchor="middle" font-size="12">meter (covers 144 MHz)</text>
+<rect x="1150" y="640" width="190" height="80" rx="8" fill="#fdecec" stroke="#c0392b" stroke-width="2"/>
+<text x="1245.0" y="668" text-anchor="middle" font-weight="bold" font-size="15">Surge protector</text>
+<text x="1245.0" y="688" text-anchor="middle" font-size="12">coax lightning arrester</text>
+<rect x="1237" y="120" width="16" height="230" fill="#c4c9cf" stroke="#8a8f96"/>
+<path d="M1245 120 V40" stroke="#b08d2a" stroke-width="5"/>
+<path d="M1245 120 L1190 175 M1245 120 L1300 175 M1245 122 L1225 175 M1245 122 L1265 175" stroke="#7d868e" stroke-width="4"/>
+<text x="1275" y="80" font-weight="bold">Antenna</text>
+<text x="1275" y="98" font-size="12">ground plane, high</text>
+<text x="1275" y="114" font-size="12">and clear</text>
+<text x="1231" y="300" text-anchor="end" font-size="12" fill="#55606e">mast</text>
+<path d="M240 425 H340" stroke="#222" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<text x="290" y="410" text-anchor="middle" font-size="12" fill="#333">SMA male</text>
+<text x="290" y="448" text-anchor="middle" font-size="12" fill="#333">to PL-259</text>
+<text x="348" y="402" font-size="11" font-weight="bold" fill="#b46900">IN</text>
+<path d="M540 425 H640" stroke="#222" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<text x="590" y="410" text-anchor="middle" font-size="12" fill="#333">PL-259 jumper</text>
+<text x="536" y="402" text-anchor="end" font-size="11" font-weight="bold" fill="#b46900">OUT</text>
+<path d="M810 425 H890" stroke="#222" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<text x="850" y="410" text-anchor="middle" font-size="12" fill="#333">jumper</text>
+<path d="M1060 425 H1110 V680 H1150" stroke="#222" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<text x="1118" y="560" text-anchor="start" font-size="12" fill="#333">main coax</text>
+<text x="1118" y="576" font-size="11" fill="#55606e">RG-8X up to 10 m,</text>
+<text x="1118" y="591" font-size="11" fill="#55606e">RG-213 / LMR-400 longer</text>
+<path d="M1340 680 H1370 V340 H1275 V180 L1250 135" stroke="#222" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<text x="1362" y="500" text-anchor="end" font-size="11" fill="#55606e">to the antenna</text>
+<text x="1362" y="515" text-anchor="end" font-size="11" fill="#55606e">(drip loop)</text>
+<rect x="300" y="700" width="260" height="100" rx="8" fill="#eef2f7" stroke="#55606e" stroke-width="2"/>
+<text x="430.0" y="728" text-anchor="middle" font-weight="bold" font-size="15">PSU S-360-12</text>
+<text x="430.0" y="748" text-anchor="middle" font-size="12">set V.ADJ to 13.8 V (no load)</text>
+<text x="430.0" y="765" text-anchor="middle" font-size="12" fill="#55606e">mains earth wire on the earth terminal</text>
+<path d="M400 700 V570 H430 V470" stroke="#d62728" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<path d="M460 700 V590 H470 V470" stroke="#222" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<rect x="383" y="608" width="34" height="16" rx="6" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="376" y="612" text-anchor="end" font-size="12" font-weight="bold">fuse 10 A</text>
+<text x="376" y="628" text-anchor="end" font-size="11" fill="#55606e">2 x 2.5 mm2 wire</text>
+<text x="478" y="530" font-size="11">13.8 V</text>
+<path d="M330 700 V670 H150 V470" stroke="#e07b00" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<text x="160" y="652" font-size="11" fill="#b06000">optional: UV-5R battery eliminator (12 V)</text>
+<text x="160" y="686" font-size="11" fill="#b06000">or simply use the radio battery</text>
+<rect x="138" y="530" width="24" height="12" rx="5" fill="#fff" stroke="#e07b00" stroke-width="2"/>
+<text x="172" y="540" font-size="11" fill="#b06000">fuse 2 A</text>
+<path d="M100 900 H1388" stroke="#2f7d4f" stroke-width="6"/>
+<text x="110" y="890" font-size="13" font-weight="bold" fill="#2f7d4f">ground bus (copper bar or thick wire)</text>
+<path d="M430 800 V900" stroke="#2f7d4f" stroke-width="3" stroke-dasharray="7 4"/>
+<path d="M532 470 V900" stroke="#2f7d4f" stroke-width="3" stroke-dasharray="7 4"/>
+<path d="M725 470 V900" stroke="#2f7d4f" stroke-width="3" stroke-dasharray="7 4"/>
+<path d="M1245 720 V900" stroke="#2f7d4f" stroke-width="3" stroke-dasharray="7 4"/>
+<path d="M1253 345 H1388 V900" stroke="#2f7d4f" stroke-width="3" stroke-dasharray="7 4" fill="none"/>
+<text x="1382" y="880" text-anchor="end" font-size="11" fill="#2f7d4f">mast ground</text>
+<path d="M1200 900 V950" stroke="#2f7d4f" stroke-width="5"/>
+<path d="M1180 950 H1220 M1188 958 H1212 M1196 966 H1204" stroke="#2f7d4f" stroke-width="3"/>
+<text x="1170" y="960" text-anchor="end" font-size="12" font-weight="bold" fill="#2f7d4f">ground rod (copper-clad, 1.5-2.4 m)</text>
+<rect x="40" y="990" width="1320" height="75" rx="8" fill="#fafbfc" stroke="#c9ced6" stroke-width="1.5"/>
+<text x="60" y="1018" font-size="13">Order of tests: 1) UV-5R alone -> SWR meter -> antenna: tune to SWR under 1.5.  2) add the LPF: SWR still under 1.5.  3) add the Mirage: about 15-20 W on LOW.</text>
+<text x="60" y="1040" font-size="13">Never key the Mirage without the antenna (or a 50 ohm dummy load).  Unplug the main coax from the station during thunderstorms.</text>
+</svg>

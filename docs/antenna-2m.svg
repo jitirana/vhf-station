@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1150" width="1400" height="1150" font-family="Arial, Helvetica, sans-serif" font-size="14">
+<title>2 m ground-plane antenna</title>
+<rect width="1400" height="1150" fill="#ffffff"/>
+<text x="700.0" y="40" text-anchor="middle" font-size="21" font-weight="bold">2 m quarter-wave ground-plane antenna (145 MHz) - side view</text>
+<text x="700.0" y="64" text-anchor="middle" font-size="13" fill="#55606e">Vertical radiator on the SO-239 centre pin, 4 radials on the flange screws bent 45 degrees down: about 50 ohm, SWR under 1.5 after trimming.</text>
+<rect x="456" y="620" width="28" height="300" fill="#c4c9cf" stroke="#8a8f96"/>
+<text x="450" y="860" text-anchor="end" font-size="13" fill="#55606e" stroke="#ffffff" stroke-width="4" paint-order="stroke">mast (metal or PVC)</text>
+<path d="M410 572 H530 V584 H490 V670 H450 V584 H410 Z" fill="#9aa3ab" stroke="#55606e" stroke-width="1.5"/>
+<path d="M444 630 H496" stroke="#55606e" stroke-width="5" stroke-linecap="round"/>
+<path d="M444 660 H496" stroke="#55606e" stroke-width="5" stroke-linecap="round"/>
+<text x="365" y="630" text-anchor="end" font-size="12">aluminium L-bracket,</text>
+<text x="365" y="646" text-anchor="end" font-size="12">2 U-bolts to the mast</text>
+<rect x="444" y="554" width="52" height="12" fill="#d0d4d8" stroke="#55606e" stroke-width="1.5"/>
+<rect x="459" y="566" width="22" height="26" fill="#b8bcc2" stroke="#55606e"/>
+<path d="M470 554 V162" stroke="#b08d2a" stroke-width="6" stroke-linecap="round"/>
+<path d="M530 554 V162" stroke="#1f5fa8" stroke-width="1.5"/>
+<path d="M522 554 H538 M522 162 H538" stroke="#1f5fa8" stroke-width="1.5"/>
+<text x="545" y="358.0" font-size="16" font-weight="bold" fill="#1f5fa8">49 cm</text>
+<text x="545" y="378.0" font-size="12" fill="#1f5fa8">radiator (cut at 51 cm,</text>
+<text x="545" y="394.0" font-size="12" fill="#1f5fa8">trim down to SWR minimum)</text>
+<text x="456" y="148" text-anchor="middle" font-size="12">tip: rounded or with a small cap (safety)</text>
+<path d="M448 560 L175.84357902639618 854.1564209736039" stroke="#7d868e" stroke-width="5" stroke-linecap="round"/>
+<path d="M492 560 L764.1564209736039 854.1564209736039" stroke="#7d868e" stroke-width="5" stroke-linecap="round"/>
+<path d="M470 562 L367.04525265923866 854.1564209736039" stroke="#a9b0b7" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 5"/>
+<path d="M470 562 L572.9547473407613 854.1564209736039" stroke="#a9b0b7" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 5"/>
+<text x="647.0782104868019" y="701.0782104868019" font-size="16" font-weight="bold" fill="#55606e">52 cm</text>
+<text x="647.0782104868019" y="719.0782104868019" font-size="12" fill="#55606e">4 radials, 45 degrees down</text>
+<path d="M600 560 A130 130 0 0 1 561.9238815542512 651.9238815542512" stroke="#d62728" stroke-width="1.5" fill="none"/>
+<path d="M496 560 H620" stroke="#d62728" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="610" y="610" font-size="13" font-weight="bold" fill="#d62728">45</text>
+<path d="M470 592 C510 620 500 710 490 760 V870" stroke="#222" stroke-width="6" fill="none"/>
+<text x="506" y="785" font-size="12" stroke="#ffffff" stroke-width="4" paint-order="stroke">coax taped down the mast</text>
+<text x="506" y="801" font-size="12" stroke="#ffffff" stroke-width="4" paint-order="stroke">every 30-40 cm, to the station</text>
+<rect x="840" y="90" width="420" height="360" rx="8" fill="#f4f7fa" stroke="#c9ced6" stroke-width="1.5"/>
+<text x="1050" y="118" text-anchor="middle" font-size="15" font-weight="bold">Detail: SO-239 seen from above</text>
+<rect x="990" y="180" width="120" height="120" rx="6" fill="#d0d4d8" stroke="#55606e" stroke-width="2"/>
+<circle cx="1050" cy="240" r="26" fill="#e3e6ea" stroke="#55606e" stroke-width="2"/>
+<circle cx="1050" cy="240" r="7" fill="#b08d2a"/>
+<path d="M1006 216 L900 180" stroke="#7d868e" stroke-width="6" stroke-linecap="round"/>
+<circle cx="1006" cy="216" r="7" fill="#ffffff" stroke="#55606e" stroke-width="2"/>
+<path d="M1094 216 L1200 180" stroke="#7d868e" stroke-width="6" stroke-linecap="round"/>
+<circle cx="1094" cy="216" r="7" fill="#ffffff" stroke="#55606e" stroke-width="2"/>
+<path d="M1006 304 L900 380" stroke="#7d868e" stroke-width="6" stroke-linecap="round"/>
+<circle cx="1006" cy="304" r="7" fill="#ffffff" stroke="#55606e" stroke-width="2"/>
+<path d="M1094 304 L1200 380" stroke="#7d868e" stroke-width="6" stroke-linecap="round"/>
+<circle cx="1094" cy="304" r="7" fill="#ffffff" stroke="#55606e" stroke-width="2"/>
+<text x="1050" y="405" text-anchor="middle" font-size="12">radials at 90 degrees to each other, one per flange hole:</text>
+<text x="1050" y="422" text-anchor="middle" font-size="12">ring terminal or a loop in the rod + M3 screw, nut and washer</text>
+<text x="1050" y="439" text-anchor="middle" font-size="12">radiator soldered into the centre pin cup (golden)</text>
+<rect x="840" y="570" width="420" height="170" rx="8" fill="#fbf7ef" stroke="#d8c7a3" stroke-width="1.5"/>
+<text x="1050" y="596" text-anchor="middle" font-size="15" font-weight="bold">Weather sealing</text>
+<text x="860" y="624" font-size="12.5">Silicone (neutral cure) over the centre-pin solder joint.</text>
+<text x="860" y="644" font-size="12.5">Self-amalgamating tape over the PL-259 / SO-239 joint,</text>
+<text x="860" y="664" font-size="12.5">then black electrical tape over it (UV).</text>
+<text x="860" y="684" font-size="12.5">Leave a drip loop in the coax below the antenna.</text>
+<text x="860" y="704" font-size="12.5">Radiator and radials: brass, copper or aluminium rod 2-4 mm.</text>
+<rect x="40" y="880" width="1320" height="250" rx="8" fill="#fafbfc" stroke="#c9ced6" stroke-width="1.5"/>
+<text x="60" y="908" font-size="13" font-weight="bold">Materials (about R$ 30-50)</text>
+<text x="60" y="934" font-size="13">1 SO-239 panel jack with square 4-hole flange.  5 rods of brass, copper or aluminium, 2-4 mm, about 55 cm each (or 2.5 mm2 solid copper wire, stiff).</text>
+<text x="60" y="960" font-size="13">4 x M3 screws, nuts, ring terminals.  Aluminium L-bracket + 2 U-bolts.  Silicone, self-amalgamating tape.  Coax with PL-259.</text>
+<text x="60" y="986" font-size="13" font-weight="bold">Tuning (UV-5R on LOW, straight into the SWR meter - not the Mirage yet)</text>
+<text x="60" y="1012" font-size="13">1. Start with the radiator at 51 cm.  Measure SWR at 144.0, 145.5 and 147.5 MHz.  Antenna in its final place, at least 1-2 m from metal objects.</text>
+<text x="60" y="1038" font-size="13">2. If SWR is lowest at 144.0 (or below the band), the radiator is long: cut 5 mm and measure again.  Repeat until the minimum is near 145.5 MHz.</text>
+<text x="60" y="1064" font-size="13">3. Target: SWR under 1.5 over 144-148 MHz.  Bend the radials a little more down (raises impedance) or up (lowers it) to improve the minimum.</text>
+<text x="60" y="1090" font-size="13" font-weight="bold">Height matters more than power on VHF: put it as high and clear as possible.  Ground the mast and the coax shield at the surge protector (see the station drawing).</text>
+</svg>
