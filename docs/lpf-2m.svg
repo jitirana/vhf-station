@@ -1,34 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1100" width="1400" height="1100" font-family="Arial, Helvetica, sans-serif" font-size="14">
-<title>2 m low-pass filter</title>
+<title>Filtro passa-baixa de 2 m</title>
 <rect width="1400" height="1100" fill="#ffffff"/>
-<text x="700.0" y="40" text-anchor="middle" font-size="21" font-weight="bold">2 m low-pass filter (144-148 MHz) - 7-pole Chebyshev, 50 ohm, up to 50 W</text>
-<text x="700.0" y="64" text-anchor="middle" font-size="13" fill="#55606e">Goes between the Mirage B23A output and the antenna (or SWR meter). Cutoff about 160 MHz; 2nd harmonic (290 MHz) about -50 dB.</text>
+<text x="700.0" y="40" text-anchor="middle" font-size="21" font-weight="bold">Filtro passa-baixa de 2 m (144-148 MHz) - Chebyshev de 7 polos, 50 ohms, até 50 W</text>
+<text x="700.0" y="64" text-anchor="middle" font-size="13" fill="#55606e">Vai entre a saída do Mirage B23A e a antena (ou o medidor de ROE). Corte em ~160 MHz; 2º harmônico (290 MHz) ~50 dB mais fraco.</text>
 <circle cx="90" cy="170" r="18" fill="#e3e6ea" stroke="#55606e" stroke-width="2"/>
 <circle cx="90" cy="170" r="5" fill="#b08d2a"/>
 <path d="M90 188 V300" stroke="#222" stroke-width="2.5" stroke-dasharray="6 4"/>
-<text x="90" y="140" text-anchor="middle" font-weight="bold">IN (from Mirage)</text>
+<text x="90" y="140" text-anchor="middle" font-weight="bold">ENTRADA (do Mirage)</text>
 <text x="90" y="122" text-anchor="middle" font-size="12" fill="#55606e">SO-239</text>
 <circle cx="1300" cy="170" r="18" fill="#e3e6ea" stroke="#55606e" stroke-width="2"/>
 <circle cx="1300" cy="170" r="5" fill="#b08d2a"/>
 <path d="M1300 188 V300" stroke="#222" stroke-width="2.5" stroke-dasharray="6 4"/>
-<text x="1300" y="140" text-anchor="middle" font-weight="bold">OUT (antenna)</text>
+<text x="1300" y="140" text-anchor="middle" font-weight="bold">SAÍDA (antena)</text>
 <text x="1300" y="122" text-anchor="middle" font-size="12" fill="#55606e">SO-239</text>
 <path d="M108 170 H230 M1130 170 H1282" stroke="#222" stroke-width="2.5"/>
 <path d="M230 170 H245" stroke="#222" stroke-width="2.5"/>
 <path d="M245 170 a27.0 27.0 0 0 1 54.0 0 a27.0 27.0 0 0 1 54.0 0 a27.0 27.0 0 0 1 54.0 0 a27.0 27.0 0 0 1 54.0 0 a27.0 27.0 0 0 1 54.0 0" stroke="#b8730a" stroke-width="3" fill="none"/>
 <path d="M515 170 H530" stroke="#222" stroke-width="2.5"/>
 <text x="380.0" y="112" text-anchor="middle" font-weight="bold">L2</text>
-<text x="380.0" y="128" text-anchor="middle" font-size="12" fill="#55606e">70 nH - 4 turns</text>
+<text x="380.0" y="128" text-anchor="middle" font-size="12" fill="#55606e">70 nH - 4 espiras</text>
 <path d="M530 170 H545" stroke="#222" stroke-width="2.5"/>
 <path d="M545 170 a27.0 27.0 0 0 1 54.0 0 a27.0 27.0 0 0 1 54.0 0 a27.0 27.0 0 0 1 54.0 0 a27.0 27.0 0 0 1 54.0 0 a27.0 27.0 0 0 1 54.0 0" stroke="#b8730a" stroke-width="3" fill="none"/>
 <path d="M815 170 H830" stroke="#222" stroke-width="2.5"/>
 <text x="680.0" y="112" text-anchor="middle" font-weight="bold">L4</text>
-<text x="680.0" y="128" text-anchor="middle" font-size="12" fill="#55606e">78 nH - 4 turns (tighter)</text>
+<text x="680.0" y="128" text-anchor="middle" font-size="12" fill="#55606e">78 nH - 4 espiras (mais juntas)</text>
 <path d="M830 170 H845" stroke="#222" stroke-width="2.5"/>
 <path d="M845 170 a27.0 27.0 0 0 1 54.0 0 a27.0 27.0 0 0 1 54.0 0 a27.0 27.0 0 0 1 54.0 0 a27.0 27.0 0 0 1 54.0 0 a27.0 27.0 0 0 1 54.0 0" stroke="#b8730a" stroke-width="3" fill="none"/>
 <path d="M1115 170 H1130" stroke="#222" stroke-width="2.5"/>
 <text x="980.0" y="112" text-anchor="middle" font-weight="bold">L6</text>
-<text x="980.0" y="128" text-anchor="middle" font-size="12" fill="#55606e">70 nH - 4 turns</text>
+<text x="980.0" y="128" text-anchor="middle" font-size="12" fill="#55606e">70 nH - 4 espiras</text>
 <path d="M230 170 V222 M208 222 H252 M208 234 H252 M230 234 V300" stroke="#222" stroke-width="2.5" fill="none"/>
 <circle cx="230" cy="170" r="4.5" fill="#222"/>
 <text x="258" y="226" font-weight="bold">C1</text>
@@ -38,49 +38,49 @@
 <circle cx="530" cy="170" r="4.5" fill="#222"/>
 <text x="558" y="226" font-weight="bold">C3</text>
 <text x="558" y="243" font-size="12">22 + 18 pF</text>
-<text x="558" y="259" font-size="11" fill="#55606e">in parallel = 40 pF</text>
+<text x="558" y="259" font-size="11" fill="#55606e">em paralelo = 40 pF</text>
 <path d="M830 170 V222 M808 222 H852 M808 234 H852 M830 234 V300" stroke="#222" stroke-width="2.5" fill="none"/>
 <circle cx="830" cy="170" r="4.5" fill="#222"/>
 <text x="858" y="226" font-weight="bold">C5</text>
 <text x="858" y="243" font-size="12">22 + 18 pF</text>
-<text x="858" y="259" font-size="11" fill="#55606e">in parallel = 40 pF</text>
+<text x="858" y="259" font-size="11" fill="#55606e">em paralelo = 40 pF</text>
 <path d="M1130 170 V222 M1108 222 H1152 M1108 234 H1152 M1130 234 V300" stroke="#222" stroke-width="2.5" fill="none"/>
 <circle cx="1130" cy="170" r="4.5" fill="#222"/>
 <text x="1158" y="226" font-weight="bold">C7</text>
 <text x="1158" y="243" font-size="12">22 pF</text>
 <text x="1158" y="259" font-size="11" fill="#55606e">NP0, 1 kV</text>
 <path d="M90 300 H1300" stroke="#222" stroke-width="3"/>
-<text x="700.0" y="322" text-anchor="middle" font-size="12" fill="#55606e">ground = copper-clad board / metal box, connected to both SO-239 bodies</text>
+<text x="700.0" y="322" text-anchor="middle" font-size="12" fill="#55606e">terra = placa cobreada / caixa metálica, ligada ao corpo dos dois SO-239</text>
 <rect x="40" y="370" width="470" height="350" rx="8" fill="#fbf7ef" stroke="#d8c7a3" stroke-width="1.5"/>
-<text x="60" y="398" font-size="16" font-weight="bold">How to wind L2, L4, L6 (air core)</text>
+<text x="60" y="398" font-size="16" font-weight="bold">Como enrolar L2, L4, L6 (núcleo de ar)</text>
 <rect x="100" y="465" width="330" height="36" fill="#c4c9cf" stroke="#8a8f96"/>
-<text x="265" y="602" text-anchor="middle" font-size="12" fill="#55606e">6 mm drill bit (form, removed afterwards)</text>
+<text x="265" y="602" text-anchor="middle" font-size="12" fill="#55606e">broca de 6 mm (forma, retirada depois)</text>
 <ellipse cx="210" cy="483" rx="8" ry="27" fill="none" stroke="#b8730a" stroke-width="5"/>
 <ellipse cx="236" cy="483" rx="8" ry="27" fill="none" stroke="#b8730a" stroke-width="5"/>
 <ellipse cx="262" cy="483" rx="8" ry="27" fill="none" stroke="#b8730a" stroke-width="5"/>
 <ellipse cx="288" cy="483" rx="8" ry="27" fill="none" stroke="#b8730a" stroke-width="5"/>
 <path d="M202 483 H140 V560" stroke="#b8730a" stroke-width="5" fill="none"/>
 <path d="M296 483 H358 V560" stroke="#b8730a" stroke-width="5" fill="none"/>
-<text x="135" y="578" text-anchor="middle" font-size="12">lead 5 mm</text>
-<text x="363" y="578" text-anchor="middle" font-size="12">lead 5 mm</text>
+<text x="135" y="578" text-anchor="middle" font-size="12">perna 5 mm</text>
+<text x="363" y="578" text-anchor="middle" font-size="12">perna 5 mm</text>
 <path d="M202 440 H296" stroke="#1f5fa8" stroke-width="1.5"/>
 <path d="M202 434 V446 M296 434 V446" stroke="#1f5fa8" stroke-width="1.5"/>
-<text x="249" y="430" text-anchor="middle" font-size="12" fill="#1f5fa8" font-weight="bold">length: L2/L6 8 mm, L4 6.5 mm</text>
-<text x="60" y="628" font-size="12.5">Wire: 1.0-1.3 mm bare or enamelled copper (or the core of</text>
-<text x="60" y="646" font-size="12.5">1.5 mm2 house wire, insulation removed).</text>
-<text x="60" y="664" font-size="12.5">4 turns on a 6 mm drill bit (inner diameter 6 mm).</text>
-<text x="60" y="682" font-size="12.5">Spread the turns to the length above; less length = more nH.</text>
-<text x="60" y="700" font-size="12.5">Scrape the enamel off the ends before soldering.</text>
+<text x="249" y="430" text-anchor="middle" font-size="12" fill="#1f5fa8" font-weight="bold">comprimento: L2/L6 8 mm, L4 6,5 mm</text>
+<text x="60" y="628" font-size="12.5">Fio: cobre nu ou esmaltado de 1,0-1,3 mm (ou o miolo de</text>
+<text x="60" y="646" font-size="12.5">cabo de 1,5 mm² sem a capa).</text>
+<text x="60" y="664" font-size="12.5">4 espiras numa broca de 6 mm (diâmetro interno 6 mm).</text>
+<text x="60" y="682" font-size="12.5">Abra as espiras até o comprimento acima; menor = mais nH.</text>
+<text x="60" y="700" font-size="12.5">Raspe o esmalte das pontas antes de soldar.</text>
 <rect x="540" y="370" width="820" height="350" rx="8" fill="#f4f7fa" stroke="#c9ced6" stroke-width="1.5"/>
-<text x="560" y="398" font-size="16" font-weight="bold">Build: top view on a copper-clad board (ground plane)</text>
+<text x="560" y="398" font-size="16" font-weight="bold">Montagem: vista de cima numa placa cobreada (plano de terra)</text>
 <rect x="610" y="440" width="680" height="190" rx="4" fill="#d9a066" stroke="#8a5a12" stroke-width="2"/>
-<text x="950.0" y="618" text-anchor="middle" font-size="12" fill="#5a3a0a">copper side up = GND (about 12 x 4 cm)</text>
+<text x="950.0" y="618" text-anchor="middle" font-size="12" fill="#5a3a0a">cobre para cima = GND (~12 x 4 cm)</text>
 <rect x="588" y="430" width="22" height="210" fill="#b98a55" stroke="#8a5a12" stroke-width="1.5"/>
 <rect x="582" y="509.0" width="34" height="52" rx="4" fill="#c4c9cf" stroke="#55606e" stroke-width="1.5"/>
-<text x="599" y="422" text-anchor="middle" font-size="12" font-weight="bold">IN</text>
+<text x="599" y="422" text-anchor="middle" font-size="12" font-weight="bold">ENTRADA</text>
 <rect x="1290" y="430" width="22" height="210" fill="#b98a55" stroke="#8a5a12" stroke-width="1.5"/>
 <rect x="1284" y="509.0" width="34" height="52" rx="4" fill="#c4c9cf" stroke="#55606e" stroke-width="1.5"/>
-<text x="1301" y="422" text-anchor="middle" font-size="12" font-weight="bold">OUT</text>
+<text x="1301" y="422" text-anchor="middle" font-size="12" font-weight="bold">SAÍDA</text>
 <path d="M610 515.0 H650 M1225 515.0 H1290" stroke="#b08d2a" stroke-width="4"/>
 <path d="M650 515.0 H680 M810 515.0 H840" stroke="#b8730a" stroke-width="4"/>
 <ellipse cx="695.0" cy="515.0" rx="7" ry="20" fill="none" stroke="#b8730a" stroke-width="4"/>
@@ -124,21 +124,21 @@
 <path d="M1225 578.0 V593.0" stroke="#9aa0a6" stroke-width="3"/>
 <circle cx="1225" cy="595.0" r="5" fill="#8a5a12"/>
 <text x="1247" y="571.0" font-size="12" font-weight="bold">C7</text>
-<text x="950.0" y="458" text-anchor="middle" font-size="11.5" fill="#5a3a0a">grey dots = junctions held in the air by the leads (no holes needed)</text>
-<text x="560" y="652" font-size="12">Capacitors stand up: one lead soldered straight to the copper (dark dot), the other to the coil junction.</text>
-<text x="560" y="669" font-size="12">Leads as short as possible (3-5 mm). C3 and C5 are two capacitors side by side (22 pF + 18 pF).</text>
-<text x="560" y="686" font-size="12">Keep the coils in one line, about 1 cm apart. A closed metal or copper-clad box is better (no RF leakage).</text>
+<text x="950.0" y="458" text-anchor="middle" font-size="11.5" fill="#5a3a0a">pontos cinza = emendas no ar, presas pelas pernas (não precisa furar)</text>
+<text x="560" y="652" font-size="12">Capacitores em pé: uma perna soldada direto no cobre (ponto escuro), a outra na emenda das bobinas.</text>
+<text x="560" y="669" font-size="12">Pernas o mais curtas possível (3-5 mm). C3 e C5 são dois capacitores lado a lado (22 pF + 18 pF).</text>
+<text x="560" y="686" font-size="12">Bobinas em linha, ~1 cm entre elas. Uma caixa fechada (metal ou placa cobreada) é melhor (sem vazar RF).</text>
 <rect x="40" y="750" width="1320" height="330" rx="8" fill="#fafbfc" stroke="#c9ced6" stroke-width="1.5"/>
-<text x="60" y="778" font-size="13" font-weight="bold">Parts</text>
-<text x="60" y="803" font-size="13">6 x 22 pF and 2 x 18 pF ceramic NP0 (C0G), 500 V or more (1 kV best).  Do NOT use common Y5V/Z5U discs: they heat and drift.</text>
-<text x="60" y="828" font-size="13">Silver-mica or 'porcelain' RF capacitors also work.  About 50 cm of 1 mm copper wire.  2 x SO-239 panel jacks.  Copper-clad board or metal box.</text>
-<text x="60" y="853" font-size="13" font-weight="bold">Expected performance</text>
-<text x="60" y="878" font-size="13">Passband 144-148 MHz: loss under 0.3 dB, SWR under 1.4.  2nd harmonic 290 MHz: about -50 dB.  3rd harmonic 435 MHz: -60 dB or better (limited by the build).</text>
-<text x="60" y="903" font-size="13" font-weight="bold">Test before transmitting through it</text>
-<text x="60" y="928" font-size="13">1. With a NanoVNA (best): S21 flat to about 155 MHz, S11 under -15 dB at 145 MHz.  Stretch or squeeze the coils to adjust.</text>
-<text x="60" y="953" font-size="13">2. Without a VNA: UV-5R on LOW -> SWR/power meter -> filter -> 50 ohm dummy load (or a good antenna).  SWR must be under 1.5 at 145 MHz.</text>
-<text x="60" y="978" font-size="13">   If the SWR is high: squeeze L4 a little, or spread L2/L6, and measure again.  Then put the Mirage in the line and check that the filter stays cool.</text>
-<text x="60" y="1003" font-size="13" font-weight="bold">Station</text>
-<text x="60" y="1028" font-size="13">UV-5R (LOW, 1 W) -> Mirage B23A (SSB/FM on FM) -> this filter -> SWR meter -> antenna.  Mirage on 13.8 V from the S-360-12 (fuse 10 A).</text>
-<text x="60" y="1053" font-size="13">Values: Chebyshev 0.1 dB ripple, n = 7, fc 160 MHz: C1 = C7 = 23.5 pF, C3 = C5 = 41.7 pF, L2 = L6 = 70.8 nH, L4 = 78.3 nH.</text>
+<text x="60" y="778" font-size="13" font-weight="bold">Componentes</text>
+<text x="60" y="803" font-size="13">6 x 22 pF e 2 x 18 pF cerâmicos NP0 (C0G), 500 V ou mais (1 kV é melhor).  NÃO use discos comuns Y5V/Z5U: esquentam e mudam de valor.</text>
+<text x="60" y="828" font-size="13">Capacitores de mica prateada ou de 'porcelana' para RF também servem.  ~50 cm de fio de cobre de 1 mm.  2 x SO-239 de painel.  Placa cobreada ou caixa metálica.</text>
+<text x="60" y="853" font-size="13" font-weight="bold">Desempenho esperado</text>
+<text x="60" y="878" font-size="13">Faixa 144-148 MHz: perda abaixo de 0,3 dB, ROE abaixo de 1,4.  2º harmônico 290 MHz: ~ -50 dB.  3º harmônico 435 MHz: -60 dB ou melhor (depende da montagem).</text>
+<text x="60" y="903" font-size="13" font-weight="bold">Teste antes de transmitir pelo filtro</text>
+<text x="60" y="928" font-size="13">1. Com NanoVNA (o melhor): S21 plano até ~155 MHz, S11 abaixo de -15 dB em 145 MHz.  Abra ou aperte as bobinas para ajustar.</text>
+<text x="60" y="953" font-size="13">2. Sem VNA: UV-5R em LOW -> medidor de ROE/potência -> filtro -> carga fantasma de 50 ohms (ou boa antena).  ROE abaixo de 1,5 em 145 MHz.</text>
+<text x="60" y="978" font-size="13">   Se a ROE ficar alta: aperte um pouco a L4, ou abra a L2/L6, e meça de novo.  Depois ligue o Mirage e confira se o filtro não esquenta.</text>
+<text x="60" y="1003" font-size="13" font-weight="bold">Estação</text>
+<text x="60" y="1028" font-size="13">UV-5R (LOW, 1 W) -> Mirage B23A (chave SSB/FM em FM) -> este filtro -> medidor de ROE -> antena.  Mirage em 13,8 V da S-360-12 (fusível 10 A).</text>
+<text x="60" y="1053" font-size="13">Valores calculados: Chebyshev ripple 0,1 dB, n = 7, fc 160 MHz: C1 = C7 = 23,5 pF, C3 = C5 = 41,7 pF, L2 = L6 = 70,8 nH, L4 = 78,3 nH.</text>
 </svg>
