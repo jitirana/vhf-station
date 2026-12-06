@@ -31,7 +31,7 @@ Ligação do cabo: o vivo do coaxial vai ao pino central (irradiante) e a malha 
 ![Filtro passa-baixa](docs/lpf-2m.png)
 
 Chebyshev de 7 polos (ripple 0,1 dB), corte em ~160 MHz, 50 ohms, até 50 W.
-C1 = C7 = 22 pF, C3 = C5 = 22 + 18 pF (NP0/C0G, 500 V ou mais),
+C1 = C7 = 22 pF, C3 = C5 = 39 pF (ou 22 + 18 pF em paralelo), todos NP0/C0G de 500 V ou mais,
 L2 = L6 = 4 espiras (8 mm de comprimento), L4 = 4 espiras (6,5 mm), fio de 1 mm numa forma de 6 mm.
 O UV-5R gera harmônicos; com 30 W o filtro é recomendado.
 

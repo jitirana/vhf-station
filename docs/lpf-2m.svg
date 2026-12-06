@@ -33,22 +33,22 @@
 <circle cx="230" cy="170" r="4.5" fill="#222"/>
 <text x="258" y="226" font-weight="bold">C1</text>
 <text x="258" y="243" font-size="12">22 pF</text>
-<text x="258" y="259" font-size="11" fill="#55606e">NP0, 1 kV</text>
+<text x="258" y="259" font-size="11" fill="#55606e">NP0, 500 V+</text>
 <path d="M530 170 V222 M508 222 H552 M508 234 H552 M530 234 V300" stroke="#222" stroke-width="2.5" fill="none"/>
 <circle cx="530" cy="170" r="4.5" fill="#222"/>
 <text x="558" y="226" font-weight="bold">C3</text>
-<text x="558" y="243" font-size="12">22 + 18 pF</text>
-<text x="558" y="259" font-size="11" fill="#55606e">em paralelo = 40 pF</text>
+<text x="558" y="243" font-size="12">39 pF</text>
+<text x="558" y="259" font-size="11" fill="#55606e">NP0 (ou 22 + 18 pF)</text>
 <path d="M830 170 V222 M808 222 H852 M808 234 H852 M830 234 V300" stroke="#222" stroke-width="2.5" fill="none"/>
 <circle cx="830" cy="170" r="4.5" fill="#222"/>
 <text x="858" y="226" font-weight="bold">C5</text>
-<text x="858" y="243" font-size="12">22 + 18 pF</text>
-<text x="858" y="259" font-size="11" fill="#55606e">em paralelo = 40 pF</text>
+<text x="858" y="243" font-size="12">39 pF</text>
+<text x="858" y="259" font-size="11" fill="#55606e">NP0 (ou 22 + 18 pF)</text>
 <path d="M1130 170 V222 M1108 222 H1152 M1108 234 H1152 M1130 234 V300" stroke="#222" stroke-width="2.5" fill="none"/>
 <circle cx="1130" cy="170" r="4.5" fill="#222"/>
 <text x="1158" y="226" font-weight="bold">C7</text>
 <text x="1158" y="243" font-size="12">22 pF</text>
-<text x="1158" y="259" font-size="11" fill="#55606e">NP0, 1 kV</text>
+<text x="1158" y="259" font-size="11" fill="#55606e">NP0, 500 V+</text>
 <path d="M90 300 H1300" stroke="#222" stroke-width="3"/>
 <text x="700.0" y="322" text-anchor="middle" font-size="12" fill="#55606e">terra = placa cobreada / caixa metálica, ligada ao corpo dos dois SO-239</text>
 <rect x="40" y="370" width="470" height="350" rx="8" fill="#fbf7ef" stroke="#d8c7a3" stroke-width="1.5"/>
@@ -126,18 +126,18 @@
 <text x="1247" y="571.0" font-size="12" font-weight="bold">C7</text>
 <text x="950.0" y="458" text-anchor="middle" font-size="11.5" fill="#5a3a0a">pontos cinza = emendas no ar, presas pelas pernas (não precisa furar)</text>
 <text x="560" y="652" font-size="12">Capacitores em pé: uma perna soldada direto no cobre (ponto escuro), a outra na emenda das bobinas.</text>
-<text x="560" y="669" font-size="12">Pernas o mais curtas possível (3-5 mm). C3 e C5 são dois capacitores lado a lado (22 pF + 18 pF).</text>
+<text x="560" y="669" font-size="12">Pernas o mais curtas possível (3-5 mm). C3 e C5: 39 pF (ou 22 + 18 pF lado a lado, em paralelo).</text>
 <text x="560" y="686" font-size="12">Bobinas em linha, ~1 cm entre elas. Uma caixa fechada (metal ou placa cobreada) é melhor (sem vazar RF).</text>
 <rect x="40" y="750" width="1320" height="330" rx="8" fill="#fafbfc" stroke="#c9ced6" stroke-width="1.5"/>
 <text x="60" y="778" font-size="13" font-weight="bold">Componentes</text>
-<text x="60" y="803" font-size="13">6 x 22 pF e 2 x 18 pF cerâmicos NP0 (C0G), 500 V ou mais (1 kV é melhor).  NÃO use discos comuns Y5V/Z5U: esquentam e mudam de valor.</text>
+<text x="60" y="803" font-size="13">2 x 22 pF (C1, C7) e 2 x 39 pF (C3, C5), cerâmicos NP0 (C0G), 500 V ou mais.  Alternativa para C3/C5: 22 + 18 pF em paralelo.  NÃO use Y5V/Z5U.</text>
 <text x="60" y="828" font-size="13">Capacitores de mica prateada ou de 'porcelana' para RF também servem.  ~50 cm de fio de cobre de 1 mm.  2 x SO-239 de painel.  Placa cobreada ou caixa metálica.</text>
 <text x="60" y="853" font-size="13" font-weight="bold">Desempenho esperado</text>
 <text x="60" y="878" font-size="13">Faixa 144-148 MHz: perda abaixo de 0,3 dB, ROE abaixo de 1,4.  2º harmônico 290 MHz: ~ -50 dB.  3º harmônico 435 MHz: -60 dB ou melhor (depende da montagem).</text>
 <text x="60" y="903" font-size="13" font-weight="bold">Teste antes de transmitir pelo filtro</text>
 <text x="60" y="928" font-size="13">1. Com NanoVNA (o melhor): S21 plano até ~155 MHz, S11 abaixo de -15 dB em 145 MHz.  Abra ou aperte as bobinas para ajustar.</text>
 <text x="60" y="953" font-size="13">2. Sem VNA: UV-5R em LOW -> medidor de ROE/potência -> filtro -> carga fantasma de 50 ohms (ou boa antena).  ROE abaixo de 1,5 em 145 MHz.</text>
-<text x="60" y="978" font-size="13">   Se a ROE ficar alta: aperte um pouco a L4, ou abra a L2/L6, e meça de novo.  Depois ligue o Mirage e confira se o filtro não esquenta.</text>
+<text x="60" y="978" font-size="13">   Se a ROE ficar alta: aperte um pouco a L4, ou abra a L2/L6, e meça de novo.  Depois, 30 s com o Mirage: capacitores e bobinas só mornos.</text>
 <text x="60" y="1003" font-size="13" font-weight="bold">Estação</text>
 <text x="60" y="1028" font-size="13">UV-5R (LOW, 1 W) -> Mirage B23A (chave SSB/FM em FM) -> este filtro -> medidor de ROE -> antena.  Mirage em 13,8 V da S-360-12 (fusível 10 A).</text>
 <text x="60" y="1053" font-size="13">Valores calculados: Chebyshev ripple 0,1 dB, n = 7, fc 160 MHz: C1 = C7 = 23,5 pF, C3 = C5 = 41,7 pF, L2 = L6 = 70,8 nH, L4 = 78,3 nH.</text>

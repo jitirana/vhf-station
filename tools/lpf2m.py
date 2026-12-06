@@ -49,10 +49,10 @@ A(f'<path d="M{xs["IN"]+18} {Y} H{xs["C1"]} M{xs["C7"]} {Y} H{xs["OUT"]-18}" str
 coil(xs["C1"], xs["C3"], Y, "L2", "70 nH - 4 espiras")
 coil(xs["C3"], xs["C5"], Y, "L4", "78 nH - 4 espiras (mais juntas)")
 coil(xs["C5"], xs["C7"], Y, "L6", "70 nH - 4 espiras")
-cap(xs["C1"], "C1", "22 pF", "NP0, 1 kV")
-cap(xs["C3"], "C3", "22 + 18 pF", "em paralelo = 40 pF")
-cap(xs["C5"], "C5", "22 + 18 pF", "em paralelo = 40 pF")
-cap(xs["C7"], "C7", "22 pF", "NP0, 1 kV")
+cap(xs["C1"], "C1", "22 pF", "NP0, 500 V+")
+cap(xs["C3"], "C3", "39 pF", "NP0 (ou 22 + 18 pF)")
+cap(xs["C5"], "C5", "39 pF", "NP0 (ou 22 + 18 pF)")
+cap(xs["C7"], "C7", "22 pF", "NP0, 500 V+")
 A(f'<path d="M{xs["IN"]} {G} H{xs["OUT"]}" stroke="#222" stroke-width="3"/>')
 A(f'<text x="{W/2}" y="{G+22}" text-anchor="middle" font-size="12" fill="#55606e">terra = placa cobreada / caixa metálica, ligada ao corpo dos dois SO-239</text>')
 
@@ -120,7 +120,7 @@ for x, n in zip(nodes, ("C1", "C3", "C5", "C7")):
 A(f'<text x="{px0+pw/2}" y="{py0+18}" text-anchor="middle" font-size="11.5" fill="#5a3a0a">pontos cinza = emendas no ar, presas pelas pernas (não precisa furar)</text>')
 lt = [
     "Capacitores em pé: uma perna soldada direto no cobre (ponto escuro), a outra na emenda das bobinas.",
-    "Pernas o mais curtas possível (3-5 mm). C3 e C5 são dois capacitores lado a lado (22 pF + 18 pF).",
+    "Pernas o mais curtas possível (3-5 mm). C3 e C5: 39 pF (ou 22 + 18 pF lado a lado, em paralelo).",
     "Bobinas em linha, ~1 cm entre elas. Uma caixa fechada (metal ou placa cobreada) é melhor (sem vazar RF).",
 ]
 for i, t in enumerate(lt):
@@ -131,14 +131,14 @@ ny = 750
 A(f'<rect x="40" y="{ny}" width="{W-80}" height="330" rx="8" fill="#fafbfc" stroke="#c9ced6" stroke-width="1.5"/>')
 notes = [
     ("b", "Componentes"),
-    ("", "6 x 22 pF e 2 x 18 pF cerâmicos NP0 (C0G), 500 V ou mais (1 kV é melhor).  NÃO use discos comuns Y5V/Z5U: esquentam e mudam de valor."),
+    ("", "2 x 22 pF (C1, C7) e 2 x 39 pF (C3, C5), cerâmicos NP0 (C0G), 500 V ou mais.  Alternativa para C3/C5: 22 + 18 pF em paralelo.  NÃO use Y5V/Z5U."),
     ("", "Capacitores de mica prateada ou de 'porcelana' para RF também servem.  ~50 cm de fio de cobre de 1 mm.  2 x SO-239 de painel.  Placa cobreada ou caixa metálica."),
     ("b", "Desempenho esperado"),
     ("", "Faixa 144-148 MHz: perda abaixo de 0,3 dB, ROE abaixo de 1,4.  2º harmônico 290 MHz: ~ -50 dB.  3º harmônico 435 MHz: -60 dB ou melhor (depende da montagem)."),
     ("b", "Teste antes de transmitir pelo filtro"),
     ("", "1. Com NanoVNA (o melhor): S21 plano até ~155 MHz, S11 abaixo de -15 dB em 145 MHz.  Abra ou aperte as bobinas para ajustar."),
     ("", "2. Sem VNA: UV-5R em LOW -> medidor de ROE/potência -> filtro -> carga fantasma de 50 ohms (ou boa antena).  ROE abaixo de 1,5 em 145 MHz."),
-    ("", "   Se a ROE ficar alta: aperte um pouco a L4, ou abra a L2/L6, e meça de novo.  Depois ligue o Mirage e confira se o filtro não esquenta."),
+    ("", "   Se a ROE ficar alta: aperte um pouco a L4, ou abra a L2/L6, e meça de novo.  Depois, 30 s com o Mirage: capacitores e bobinas só mornos."),
     ("b", "Estação"),
     ("", "UV-5R (LOW, 1 W) -> Mirage B23A (chave SSB/FM em FM) -> este filtro -> medidor de ROE -> antena.  Mirage em 13,8 V da S-360-12 (fusível 10 A)."),
     ("", "Valores calculados: Chebyshev ripple 0,1 dB, n = 7, fc 160 MHz: C1 = C7 = 23,5 pF, C3 = C5 = 41,7 pF, L2 = L6 = 70,8 nH, L4 = 78,3 nH."),
