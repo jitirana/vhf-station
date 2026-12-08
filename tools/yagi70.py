@@ -185,7 +185,7 @@ notes(o, 720, 100, 640, 770, [
     ("b", "3. Primeiro QSO"),
     ("", "Rádio no canal da repetidora (o deslocamento já está programado)."),
     ("", "Escute antes: só transmita com a frequência livre."),
-    ("", "Comece em LOW (1 W).  Com a Yagi isso já equivale a ~8 W da plano terra."),
+    ("", "Comece em LOW (1 W).  Com a Yagi isso já equivale a ~6 W na plano terra."),
     ("", "Se a repetidora não abrir ou o colega reportar chiado, passe para HIGH."),
     ("", "Chamada: 'PT7ON, aqui [seu indicativo], na escuta?'  Identifique-se no"),
     ("", "início e no fim do contato.  Câmbios curtos: a repetidora tem tempo limite."),

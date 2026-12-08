@@ -72,7 +72,7 @@
 <text x="740" y="414" font-size="13" font-weight="bold">3. Primeiro QSO</text>
 <text x="740" y="440" font-size="13">Rádio no canal da repetidora (o deslocamento já está programado).</text>
 <text x="740" y="466" font-size="13">Escute antes: só transmita com a frequência livre.</text>
-<text x="740" y="492" font-size="13">Comece em LOW (1 W).  Com a Yagi isso já equivale a ~8 W da plano terra.</text>
+<text x="740" y="492" font-size="13">Comece em LOW (1 W).  Com a Yagi isso já equivale a ~6 W na plano terra.</text>
 <text x="740" y="518" font-size="13">Se a repetidora não abrir ou o colega reportar chiado, passe para HIGH.</text>
 <text x="740" y="544" font-size="13">Chamada: 'PT7ON, aqui [seu indicativo], na escuta?'  Identifique-se no</text>
 <text x="740" y="570" font-size="13">início e no fim do contato.  Câmbios curtos: a repetidora tem tempo limite.</text>
