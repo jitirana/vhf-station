@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 940" width="1400" height="940" font-family="Arial, Helvetica, sans-serif" font-size="14">
+<title>Como apontar a Yagi para Orós</title>
+<rect width="1400" height="940" fill="#ffffff"/>
+<text x="700.0" y="40" text-anchor="middle" font-size="21" font-weight="bold">Como apontar a Yagi: Cedro-CE -> repetidora PT7ON em Orós-CE</text>
+<text x="700.0" y="64" text-anchor="middle" font-size="13" fill="#55606e">Distância ~43 km.  Azimute verdadeiro ~22°.  Na bússola (declinação ~21.5° oeste): ~44°.  Calculado até o centro de Orós; a repetidora pode estar alguns graus ao lado.</text>
+<circle cx="360" cy="470" r="280" fill="#f4f7fa" stroke="#55606e" stroke-width="2"/>
+<path d="M360.0 190.0 L360.0 208.0" stroke="#55606e" stroke-width="2"/>
+<path d="M408.6214897467405 194.25382915658173 L407.23230432540504 202.13229118067943" stroke="#55606e" stroke-width="2"/>
+<path d="M455.76564013118724 206.88606617994566 L453.0294789845819 214.4036071462329" stroke="#55606e" stroke-width="2"/>
+<path d="M500.0 227.51288694035716 L491.0 243.10134420847706" stroke="#55606e" stroke-width="2"/>
+<path d="M539.980530712231 255.50755592668617 L534.8382298347387 261.635911471638" stroke="#55606e" stroke-width="2"/>
+<path d="M574.4924440733139 290.01946928776897 L568.364088528362 295.16177016526126" stroke="#55606e" stroke-width="2"/>
+<path d="M602.4871130596428 330.0 L586.898655791523 339.0" stroke="#55606e" stroke-width="2"/>
+<path d="M623.1139338200544 374.2343598688127 L615.596392853767 376.97052101541806" stroke="#55606e" stroke-width="2"/>
+<path d="M635.7461708434182 421.3785102532595 L627.8677088193206 422.7676956745949" stroke="#55606e" stroke-width="2"/>
+<path d="M640.0 470.0 L622.0 470.0" stroke="#55606e" stroke-width="2"/>
+<path d="M635.7461708434182 518.6214897467405 L627.8677088193206 517.232304325405" stroke="#55606e" stroke-width="2"/>
+<path d="M623.1139338200544 565.7656401311872 L615.5963928537672 563.0294789845818" stroke="#55606e" stroke-width="2"/>
+<path d="M602.4871130596429 610.0 L586.898655791523 601.0" stroke="#55606e" stroke-width="2"/>
+<path d="M574.4924440733139 649.980530712231 L568.364088528362 644.8382298347387" stroke="#55606e" stroke-width="2"/>
+<path d="M539.980530712231 684.4924440733138 L534.8382298347387 678.364088528362" stroke="#55606e" stroke-width="2"/>
+<path d="M500.0 712.4871130596429 L491.0 696.898655791523" stroke="#55606e" stroke-width="2"/>
+<path d="M455.7656401311873 733.1139338200544 L453.02947898458194 725.596392853767" stroke="#55606e" stroke-width="2"/>
+<path d="M408.6214897467405 745.7461708434182 L407.23230432540504 737.8677088193206" stroke="#55606e" stroke-width="2"/>
+<path d="M360.00000000000006 750.0 L360.00000000000006 732.0" stroke="#55606e" stroke-width="2"/>
+<path d="M311.3785102532595 745.7461708434182 L312.7676956745949 737.8677088193206" stroke="#55606e" stroke-width="2"/>
+<path d="M264.23435986881276 733.1139338200544 L266.9705210154181 725.5963928537672" stroke="#55606e" stroke-width="2"/>
+<path d="M219.99999999999997 712.4871130596428 L228.99999999999997 696.898655791523" stroke="#55606e" stroke-width="2"/>
+<path d="M180.019469287769 684.4924440733139 L185.16177016526132 678.364088528362" stroke="#55606e" stroke-width="2"/>
+<path d="M145.5075559266862 649.980530712231 L151.635911471638 644.8382298347387" stroke="#55606e" stroke-width="2"/>
+<path d="M117.51288694035725 610.0000000000001 L133.10134420847714 601.0000000000001" stroke="#55606e" stroke-width="2"/>
+<path d="M96.88606617994566 565.7656401311872 L104.4036071462329 563.0294789845818" stroke="#55606e" stroke-width="2"/>
+<path d="M84.25382915658173 518.6214897467405 L92.13229118067943 517.232304325405" stroke="#55606e" stroke-width="2"/>
+<path d="M80.0 470.00000000000006 L98.0 470.00000000000006" stroke="#55606e" stroke-width="2"/>
+<path d="M84.25382915658173 421.3785102532596 L92.13229118067937 422.7676956745951" stroke="#55606e" stroke-width="2"/>
+<path d="M96.88606617994566 374.2343598688127 L104.40360714623293 376.97052101541806" stroke="#55606e" stroke-width="2"/>
+<path d="M117.51288694035719 330.0 L133.1013442084771 339.0" stroke="#55606e" stroke-width="2"/>
+<path d="M145.50755592668614 290.01946928776897 L151.63591147163794 295.1617701652613" stroke="#55606e" stroke-width="2"/>
+<path d="M180.0194692877689 255.50755592668622 L185.16177016526123 261.63591147163805" stroke="#55606e" stroke-width="2"/>
+<path d="M219.9999999999999 227.51288694035725 L228.9999999999999 243.10134420847714" stroke="#55606e" stroke-width="2"/>
+<path d="M264.2343598688128 206.88606617994566 L266.97052101541817 214.4036071462329" stroke="#55606e" stroke-width="2"/>
+<path d="M311.3785102532595 194.25382915658173 L312.76769567459496 202.13229118067943" stroke="#55606e" stroke-width="2"/>
+<text x="360.0" y="172.0" text-anchor="middle" font-size="18" font-weight="bold">N</text>
+<text x="664.0" y="476.0" text-anchor="middle" font-size="18" font-weight="bold">L</text>
+<text x="360.00000000000006" y="780.0" text-anchor="middle" font-size="18" font-weight="bold">S</text>
+<text x="56.0" y="476.00000000000006" text-anchor="middle" font-size="18" font-weight="bold">O</text>
+<path d="M360 470 L360.0 265.0" stroke="#55606e" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="372.0" y="259.0" font-size="15" font-weight="bold" fill="#55606e"></text>
+<text x="372.0" y="277.0" font-size="12" fill="#55606e"></text>
+<path d="M360 470 L284.86724852151906 279.26439856368495" stroke="#6d3fc0" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="296.86724852151906" y="273.26439856368495" font-size="15" font-weight="bold" fill="#6d3fc0">N magnético</text>
+<text x="296.86724852151906" y="291.26439856368495" font-size="12" fill="#6d3fc0">(~21.5° a oeste)</text>
+<path d="M360 470 L437.4457922795883 280.1918092963666" stroke="#d62728" stroke-width="6"/>
+<text x="449.4457922795883" y="274.1918092963666" font-size="15" font-weight="bold" fill="#d62728">Orós 22° verdadeiro</text>
+<text x="449.4457922795883" y="292.1918092963666" font-size="12" fill="#d62728">= 44° na bússola</text>
+<circle cx="360" cy="470" r="8" fill="#1f5fa8"/>
+<text x="348" y="498" text-anchor="end" font-size="14" font-weight="bold" fill="#1f5fa8">Cedro (você)</text>
+<path d="M405.3341223100029 358.89276641738536 A120 120 0 0 0 360 350" stroke="#d62728" stroke-width="1.5" fill="none"/>
+<text x="376" y="342" font-size="13" fill="#d62728">22°</text>
+<rect x="720" y="100" width="640" height="770" rx="8" fill="#fafbfc" stroke="#c9ced6" stroke-width="1.5"/>
+<text x="740" y="128" font-size="13" font-weight="bold">1. Apontar (antes de transmitir)</text>
+<text x="740" y="154" font-size="13">Bússola ou celular: aponte a FRENTE da Yagi (diretores) para 44° magnéticos,</text>
+<text x="740" y="180" font-size="13">ou 22° se o app mostrar norte verdadeiro.  Afaste a bússola de metal.</text>
+<text x="740" y="206" font-size="13">Outra forma: no Google Earth, trace a linha Cedro -> Orós e escolha</text>
+<text x="740" y="232" font-size="13">um ponto de referência no horizonte (morro, torre, árvore) nessa direção.</text>
+<text x="740" y="258" font-size="13">Elementos na VERTICAL.  Gôndola na horizontal (ou levemente para cima).</text>
+<text x="740" y="284" font-size="13" font-weight="bold">2. Ajuste fino pelo ouvido</text>
+<text x="740" y="310" font-size="13">Peça a um colega que fale pela repetidora (ou espere o QSO de alguém).</text>
+<text x="740" y="336" font-size="13">Gire a antena aos poucos, 5° por vez, para um lado e para o outro.</text>
+<text x="740" y="362" font-size="13">Fique onde o chiado some e o sinal está mais limpo.  Marque no mastro.</text>
+<text x="740" y="388" font-size="13">O feixe tem ~±30° de largura: um erro de 10° quase não muda nada.</text>
+<text x="740" y="414" font-size="13" font-weight="bold">3. Primeiro QSO</text>
+<text x="740" y="440" font-size="13">Rádio no canal da repetidora (o deslocamento já está programado).</text>
+<text x="740" y="466" font-size="13">Escute antes: só transmita com a frequência livre.</text>
+<text x="740" y="492" font-size="13">Comece em LOW (1 W).  Com a Yagi isso já equivale a ~6 W na plano terra.</text>
+<text x="740" y="518" font-size="13">Se a repetidora não abrir ou o colega reportar chiado, passe para HIGH.</text>
+<text x="740" y="544" font-size="13">Chamada: 'PT7ON, aqui [seu indicativo], na escuta?'  Identifique-se no</text>
+<text x="740" y="570" font-size="13">início e no fim do contato.  Câmbios curtos: a repetidora tem tempo limite.</text>
+<text x="740" y="596" font-size="13" font-weight="bold">4. Cuidados</text>
+<text x="740" y="622" font-size="13">Nunca transmita com a antena desligada ou com ROE acima de 2.</text>
+<text x="740" y="648" font-size="13">UV-5R em HIGH aquece: câmbios curtos.  Use o eliminador de bateria em casa.</text>
+<text x="740" y="674" font-size="13">Aterre o mastro e use o protetor de surto (mesmo terra da estação de 2 m).</text>
+<text x="740" y="700" font-size="13">Desconecte o coaxial em dias de tempestade.</text>
+<text x="740" y="726" font-size="13">A Yagi só cobre Orós: para outras repetidoras, use a plano terra.</text>
+<text x="740" y="752" font-size="13" font-weight="bold">Por que vale a pena</text>
+<text x="740" y="778" font-size="13">A 43 km, potência não é o problema; o ganho e a altura são.  A Yagi</text>
+<text x="740" y="804" font-size="13">dá ~8 dB a mais que a plano terra para TRANSMITIR e para RECEBER,</text>
+<text x="740" y="830" font-size="13">e rejeita ruído e interferência que vêm de outras direções.</text>
+</svg>

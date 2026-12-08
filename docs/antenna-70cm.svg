@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 985" width="1400" height="985" font-family="Arial, Helvetica, sans-serif" font-size="14">
+<title>Antena ground plane de 70 cm</title>
+<rect width="1400" height="985" fill="#ffffff"/>
+<text x="700.0" y="40" text-anchor="middle" font-size="21" font-weight="bold">Antena ground plane de 1/4 de onda para 70 cm (439,650 MHz) - vista lateral</text>
+<text x="700.0" y="64" text-anchor="middle" font-size="13" fill="#55606e">Mesma construção da antena de 2 m, só que 3 vezes menor: irradiante no pino central do SO-239, 4 radiais a 45° para baixo, ~50 ohms.</text>
+<rect x="456" y="530" width="28" height="330" fill="#c4c9cf" stroke="#8a8f96"/>
+<text x="450" y="800" text-anchor="end" font-size="13" fill="#55606e" stroke="#ffffff" stroke-width="4" paint-order="stroke">mastro (metal ou PVC)</text>
+<path d="M410 482 H530 V494 H490 V580 H450 V494 H410 Z" fill="#9aa3ab" stroke="#55606e" stroke-width="1.5"/>
+<path d="M444 540 H496" stroke="#55606e" stroke-width="5" stroke-linecap="round"/>
+<path d="M444 570 H496" stroke="#55606e" stroke-width="5" stroke-linecap="round"/>
+<text x="365" y="540" text-anchor="end" font-size="12">cantoneira de alumínio,</text>
+<text x="365" y="556" text-anchor="end" font-size="12">2 grampos U no mastro</text>
+<rect x="444" y="464" width="52" height="12" fill="#d0d4d8" stroke="#55606e" stroke-width="1.5"/>
+<rect x="459" y="476" width="22" height="26" fill="#b8bcc2" stroke="#55606e"/>
+<path d="M470 464 V140.0" stroke="#b08d2a" stroke-width="6" stroke-linecap="round"/>
+<path d="M530 464 V140.0" stroke="#1f5fa8" stroke-width="1.5"/>
+<path d="M522 464 H538 M522 140.0 H538" stroke="#1f5fa8" stroke-width="1.5"/>
+<text x="545" y="302.0" font-size="16" font-weight="bold" fill="#1f5fa8">16,2 cm</text>
+<text x="545" y="322.0" font-size="12" fill="#1f5fa8">irradiante (corte em 17,7 cm</text>
+<text x="545" y="338.0" font-size="12" fill="#1f5fa8">e apare de 2 em 2 mm)</text>
+<text x="482" y="144.0" font-size="12" stroke="#ffffff" stroke-width="5" paint-order="stroke">ponta arredondada ou com tampinha</text>
+<path d="M448 470 L221.09841302233525 718.9015869776647" stroke="#7d868e" stroke-width="5" stroke-linecap="round"/>
+<path d="M470 472 L382.88444455781735 718.9015869776647" stroke="#a9b0b7" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 5"/>
+<path d="M492 470 L718.9015869776647 718.9015869776647" stroke="#7d868e" stroke-width="5" stroke-linecap="round"/>
+<path d="M470 472 L557.1155554421827 718.9015869776647" stroke="#a9b0b7" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 5"/>
+<text x="624.4507934888323" y="588.4507934888323" font-size="16" font-weight="bold" fill="#55606e">17,6 cm</text>
+<text x="624.4507934888323" y="606.4507934888323" font-size="12" fill="#55606e">4 radiais, 45° para baixo</text>
+<path d="M600 470 A130 130 0 0 1 561.9238815542512 561.9238815542512" stroke="#d62728" stroke-width="1.5" fill="none"/>
+<path d="M496 470 H620" stroke="#d62728" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="610" y="520" font-size="13" font-weight="bold" fill="#d62728">45</text>
+<path d="M470 502 C510 530 500 620 490 670 V860" stroke="#222" stroke-width="6" fill="none"/>
+<text x="506" y="770" font-size="12" stroke="#ffffff" stroke-width="4" paint-order="stroke">coaxial de baixa perda, o mais curto possível</text>
+<path d="M80 850 H280" stroke="#222" stroke-width="3"/>
+<path d="M80 842 V858 M280 842 V858" stroke="#222" stroke-width="2"/>
+<text x="180" y="836" text-anchor="middle" font-size="12">10 cm (escala)</text>
+<rect x="820" y="90" width="460" height="250" rx="8" fill="#f4f7fa" stroke="#c9ced6" stroke-width="1.5"/>
+<text x="1050" y="118" text-anchor="middle" font-size="15" font-weight="bold">Medidas: 2 m x 70 cm</text>
+<text x="840" y="152" font-size="13" font-weight="bold"></text>
+<text x="1020" y="152" font-size="13" text-anchor="middle" font-weight="bold">2 m (145 MHz)</text>
+<text x="1180" y="152" font-size="13" text-anchor="middle" font-weight="bold">70 cm (439,65 MHz)</text>
+<text x="840" y="182" font-size="13">1/4 de onda</text>
+<text x="1020" y="182" font-size="13" text-anchor="middle">51,7 cm</text>
+<text x="1180" y="182" font-size="13" text-anchor="middle">17,0 cm</text>
+<text x="840" y="212" font-size="13">irradiante</text>
+<text x="1020" y="212" font-size="13" text-anchor="middle">49 cm</text>
+<text x="1180" y="212" font-size="13" text-anchor="middle">16,2 cm</text>
+<text x="840" y="242" font-size="13">corte inicial</text>
+<text x="1020" y="242" font-size="13" text-anchor="middle">51 cm</text>
+<text x="1180" y="242" font-size="13" text-anchor="middle">17,7 cm</text>
+<text x="840" y="272" font-size="13">radiais</text>
+<text x="1020" y="272" font-size="13" text-anchor="middle">52 cm</text>
+<text x="1180" y="272" font-size="13" text-anchor="middle">17,6 cm</text>
+<text x="840" y="302" font-size="13">passo do ajuste</text>
+<text x="1020" y="302" font-size="13" text-anchor="middle">5 mm</text>
+<text x="1180" y="302" font-size="13" text-anchor="middle">2 mm</text>
+<rect x="820" y="420" width="460" height="250" rx="8" fill="#fbf7ef" stroke="#d8c7a3" stroke-width="1.5"/>
+<text x="1050" y="448" text-anchor="middle" font-size="15" font-weight="bold">Perda do coaxial em 440 MHz (por 10 m)</text>
+<text x="850" y="482" font-size="13" font-weight="bold">RG-58</text>
+<text x="970" y="482" font-size="13">~3,5 dB (metade da potência!)</text>
+<text x="850" y="506" font-size="13" font-weight="bold">RG-8X</text>
+<text x="970" y="506" font-size="13">~2,2 dB</text>
+<text x="850" y="530" font-size="13" font-weight="bold">RG-213</text>
+<text x="970" y="530" font-size="13">~1,6 dB</text>
+<text x="850" y="554" font-size="13" font-weight="bold">LMR-400</text>
+<text x="970" y="554" font-size="13">~0,9 dB</text>
+<text x="850" y="590" font-size="12.5" fill="#55606e">Em UHF o cabo perde 2-3 vezes mais que em 2 m.</text>
+<text x="850" y="610" font-size="12.5" fill="#55606e">Com os 4-5 W do UV-5R: até ~8 m RG-8X;</text>
+<text x="850" y="630" font-size="12.5" fill="#55606e">mais que isso, RG-213 ou LMR-400.</text>
+<text x="850" y="650" font-size="12.5" fill="#55606e">Conectores N ou PL-259 bem montados; vede tudo.</text>
+<rect x="40" y="890" width="1320" height="80" rx="8" fill="#fafbfc" stroke="#c9ced6" stroke-width="1.5"/>
+<text x="60" y="918" font-size="13" font-weight="bold">Ajuste: UV-5R em LOW -> medidor de ROE que cubra 430-440 MHz (ou NanoVNA) -> antena, já no lugar definitivo</text>
+<text x="60" y="942" font-size="13">Comece com 17,7 cm.  Meça na frequência em que o rádio TRANSMITE (entrada da repetidora).  ROE menor abaixo dela = irradiante comprido: corte 2 mm.  Meta: ROE abaixo de 1,5.</text>
+</svg>

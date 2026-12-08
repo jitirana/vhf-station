@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 620" width="1400" height="620" font-family="Arial, Helvetica, sans-serif" font-size="14">
+<title>Ligações da estação UHF</title>
+<rect width="1400" height="620" fill="#ffffff"/>
+<text x="700.0" y="40" text-anchor="middle" font-size="21" font-weight="bold">Estação UHF (70 cm): UV-5R direto para a antena, via repetidora 439,650 MHz</text>
+<text x="700.0" y="64" text-anchor="middle" font-size="13" fill="#55606e">Caminho separado da estação de 2 m: o Mirage B23A e o filtro de 2 m NÃO entram aqui.</text>
+<rect x="60" y="200" width="190" height="90" rx="8" fill="#e6f0fb" stroke="#1f5fa8" stroke-width="2"/>
+<text x="155.0" y="228" text-anchor="middle" font-weight="bold" font-size="15">Baofeng UV-5R</text>
+<text x="155.0" y="248" text-anchor="middle" font-size="12">canal da repetidora</text>
+<text x="155.0" y="265" text-anchor="middle" font-size="12" fill="#55606e">HIGH ~4 W / LOW ~1 W</text>
+<rect x="400" y="200" width="190" height="90" rx="8" fill="#f1ecfa" stroke="#6d3fc0" stroke-width="2"/>
+<text x="495.0" y="228" text-anchor="middle" font-weight="bold" font-size="15">Medidor ROE</text>
+<text x="495.0" y="248" text-anchor="middle" font-size="12">faixa 430-440 MHz</text>
+<text x="495.0" y="265" text-anchor="middle" font-size="12" fill="#55606e">(ou NanoVNA no ajuste)</text>
+<rect x="780" y="370" width="200" height="80" rx="8" fill="#fdecec" stroke="#c0392b" stroke-width="2"/>
+<text x="880.0" y="398" text-anchor="middle" font-weight="bold" font-size="15">Protetor de surto</text>
+<text x="880.0" y="418" text-anchor="middle" font-size="12">centelhador coaxial</text>
+<text x="880.0" y="435" text-anchor="middle" font-size="12" fill="#55606e">(até 500 MHz ou mais)</text>
+<rect x="1142" y="150" width="16" height="240" fill="#c4c9cf" stroke="#8a8f96"/>
+<path d="M1150 150 V100" stroke="#b08d2a" stroke-width="5"/>
+<path d="M1150 150 L1118 182 M1150 150 L1182 182 M1150 152 L1138 182 M1150 152 L1162 182" stroke="#7d868e" stroke-width="4"/>
+<text x="1180" y="118" font-weight="bold">Antena 70 cm</text>
+<text x="1180" y="136" font-size="12">ground plane, alta e</text>
+<text x="1180" y="152" font-size="12">com visada para a repetidora</text>
+<path d="M250 245 H400" stroke="#222" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<text x="325" y="230" text-anchor="middle" font-size="12" fill="#333">jumper SMA macho</text>
+<text x="325" y="268" text-anchor="middle" font-size="12" fill="#333">para PL-259 (curto)</text>
+<path d="M590 245 H680 V410 H780" stroke="#222" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<text x="688" y="320" text-anchor="start" font-size="12" fill="#333">coaxial principal</text>
+<text x="688" y="336" font-size="11" fill="#55606e">RG-8X até ~8 m,</text>
+<text x="688" y="351" font-size="11" fill="#55606e">RG-213 / LMR-400 se maior</text>
+<path d="M980 410 H1190 V190 L1155 160" stroke="#222" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<text x="1000" y="432" font-size="11" fill="#55606e">para a antena (com pingadeira)</text>
+<path d="M700 500 H1300" stroke="#2f7d4f" stroke-width="6"/>
+<path d="M880 450 V500 M1150 390 V500" stroke="#2f7d4f" stroke-width="3" stroke-dasharray="7 4"/>
+<text x="1300" y="524" text-anchor="end" font-size="12" font-weight="bold" fill="#2f7d4f">mesmo barramento e haste de terra da estação de 2 m</text>
+<rect x="40" y="540" width="1320" height="70" rx="8" fill="#fafbfc" stroke="#c9ced6" stroke-width="1.5"/>
+<text x="60" y="568" font-size="13">Não passe o UHF pelo Mirage B23A (só 2 m) nem pelo filtro de 2 m (corte em 160 MHz: bloqueia 440 MHz e devolve a potência ao rádio).</text>
+<text x="60" y="590" font-size="13">Use LOW sempre que a repetidora abrir bem; HIGH só se precisar.  Fonte: a própria bateria ou o eliminador de bateria do UV-5R.</text>
+</svg>
