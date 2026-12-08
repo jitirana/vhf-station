@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1120" width="1400" height="1120" font-family="Arial, Helvetica, sans-serif" font-size="14">
+<title>Yagi de 5 elementos para 70 cm</title>
+<rect width="1400" height="1120" fill="#ffffff"/>
+<text x="700.0" y="40" text-anchor="middle" font-size="21" font-weight="bold">Yagi de 5 elementos para 439,650 MHz - polarização VERTICAL (vista de lado)</text>
+<text x="700.0" y="64" text-anchor="middle" font-size="13" fill="#55606e">Ganho ~10 dBi (~8 dB acima da plano terra), frente/costas ~20 dB, ROE abaixo de 1,4 de 433 a 446 MHz (modelo NEC-2).  Gôndola de PVC ou madeira, elementos de vareta de 3 mm.</text>
+<rect x="85.0" y="410" width="853.6" height="20" rx="4" fill="#e8dcc4" stroke="#a08a5c" stroke-width="1.5"/>
+<text x="136.99999999999997" y="382" font-size="12" fill="#7a6640">gôndola: PVC 20-25 mm</text>
+<text x="136.99999999999997" y="398" font-size="12" fill="#7a6640">ou madeira, sem metal</text>
+<rect x="92.99999999999997" y="430" width="28" height="380" fill="#c4c9cf" stroke="#8a8f96"/>
+<text x="128.99999999999997" y="780" text-anchor="start" font-size="13" fill="#55606e">mastro</text>
+<path d="M82.99999999999997 404 H130.99999999999997 M82.99999999999997 436 H130.99999999999997" stroke="#55606e" stroke-width="4"/>
+<text x="106.99999999999997" y="250" text-anchor="middle" font-size="12">mastro termina</text>
+<text x="106.99999999999997" y="265" text-anchor="middle" font-size="12">na gôndola,</text>
+<text x="106.99999999999997" y="280" text-anchor="middle" font-size="12">25 cm ATRÁS</text>
+<text x="106.99999999999997" y="295" text-anchor="middle" font-size="12">do refletor</text>
+<path d="M106.99999999999997 302 V396" stroke="#55606e" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M914.6 420 H964.6" stroke="#d62728" stroke-width="4"/>
+<path d="M964.6 408 L984.6 420 L964.6 432 Z" fill="#d62728"/>
+<text x="949.6" y="398" text-anchor="middle" font-size="14" font-weight="bold" fill="#d62728">para Orós</text>
+<path d="M360.0 234.64999999999998 V605.35" stroke="#b08d2a" stroke-width="6" stroke-linecap="round"/>
+<text x="360.0" y="206.64999999999998" text-anchor="middle" font-size="14" font-weight="bold" fill="#b08d2a">Refletor</text>
+<text x="360.0" y="224.64999999999998" text-anchor="middle" font-size="14" font-weight="bold">337 mm</text>
+<path d="M360.0 617.35 V647.35" stroke="#1f5fa8" stroke-width="1"/>
+<path d="M457.9 241.79999999999998 V414.5" stroke="#1f5fa8" stroke-width="6" stroke-linecap="round"/>
+<path d="M457.9 425.5 V598.2" stroke="#1f5fa8" stroke-width="6" stroke-linecap="round"/>
+<text x="457.9" y="213.79999999999998" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f5fa8">Excitado</text>
+<text x="457.9" y="231.79999999999998" text-anchor="middle" font-size="14" font-weight="bold">324 mm</text>
+<path d="M457.9 610.2 V640.2" stroke="#1f5fa8" stroke-width="1"/>
+<path d="M539.3 255.0 V585.0" stroke="#b08d2a" stroke-width="6" stroke-linecap="round"/>
+<text x="539.3" y="227.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#b08d2a">D1</text>
+<text x="539.3" y="245.0" text-anchor="middle" font-size="14" font-weight="bold">300 mm</text>
+<path d="M539.3 597.0 V627.0" stroke="#1f5fa8" stroke-width="1"/>
+<path d="M725.2 252.25 V587.75" stroke="#b08d2a" stroke-width="6" stroke-linecap="round"/>
+<text x="725.2" y="224.25" text-anchor="middle" font-size="14" font-weight="bold" fill="#b08d2a">D2</text>
+<text x="725.2" y="242.25" text-anchor="middle" font-size="14" font-weight="bold">305 mm</text>
+<path d="M725.2 599.75 V629.75" stroke="#1f5fa8" stroke-width="1"/>
+<path d="M894.6 258.29999999999995 V581.7" stroke="#b08d2a" stroke-width="6" stroke-linecap="round"/>
+<text x="894.6" y="230.29999999999995" text-anchor="middle" font-size="14" font-weight="bold" fill="#b08d2a">D3</text>
+<text x="894.6" y="248.29999999999995" text-anchor="middle" font-size="14" font-weight="bold">294 mm</text>
+<path d="M894.6 593.7 V623.7" stroke="#1f5fa8" stroke-width="1"/>
+<path d="M360 665.35 H894.6" stroke="#1f5fa8" stroke-width="1.5"/>
+<path d="M360.0 657.35 V673.35" stroke="#1f5fa8" stroke-width="2"/>
+<text x="360.0" y="691.35" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f5fa8">0</text>
+<path d="M457.9 657.35 V673.35" stroke="#1f5fa8" stroke-width="2"/>
+<text x="457.9" y="691.35" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f5fa8">89</text>
+<path d="M539.3 657.35 V673.35" stroke="#1f5fa8" stroke-width="2"/>
+<text x="539.3" y="691.35" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f5fa8">163</text>
+<path d="M725.2 657.35 V673.35" stroke="#1f5fa8" stroke-width="2"/>
+<text x="725.2" y="691.35" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f5fa8">332</text>
+<path d="M894.6 657.35 V673.35" stroke="#1f5fa8" stroke-width="2"/>
+<text x="894.6" y="691.35" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f5fa8">486</text>
+<text x="627.3" y="713.35" text-anchor="middle" font-size="12" fill="#1f5fa8">posição de cada elemento na gôndola, em mm, medida a partir do refletor (centro a centro)</text>
+<path d="M106.99999999999997 665.35 H360" stroke="#55606e" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="233.5" y="657.35" text-anchor="middle" font-size="12" fill="#55606e">250</text>
+<rect x="990" y="130" width="385" height="480" rx="8" fill="#eef7ee" stroke="#9cc5a6" stroke-width="1.5"/>
+<text x="1185" y="158" text-anchor="middle" font-size="15" font-weight="bold">Detalhe: ligação do excitado</text>
+<rect x="1125" y="340" width="120" height="80" rx="6" fill="#ffffff" stroke="#55606e" stroke-width="1.5"/>
+<text x="1251" y="352" font-size="11" fill="#55606e">caixinha de</text>
+<text x="1251" y="366" font-size="11" fill="#55606e">passagem (vedada)</text>
+<path d="M1185 180 V372" stroke="#1f5fa8" stroke-width="6" stroke-linecap="round"/>
+<path d="M1185 388 V530" stroke="#1f5fa8" stroke-width="6" stroke-linecap="round"/>
+<text x="1199" y="260" font-size="12" font-weight="bold" fill="#1f5fa8">metade de cima: 157 mm</text>
+<text x="1199" y="490" font-size="12" font-weight="bold" fill="#1f5fa8">metade de baixo: 157 mm</text>
+<text x="1119" y="384" text-anchor="end" font-size="12" fill="#d62728" font-weight="bold">vão de 10 mm</text>
+<path d="M1185 372 C1155 372 1145 390 1145 400" stroke="#b08d2a" stroke-width="3" fill="none"/>
+<path d="M1185 388 C1215 388 1205 400 1195 408" stroke="#9aa0a6" stroke-width="3" fill="none"/>
+<text x="1000" y="320" font-size="12" fill="#8a6d1a" font-weight="bold">vivo -> metade de CIMA</text>
+<text x="1000" y="336" font-size="12" fill="#55606e" font-weight="bold">malha -> metade de BAIXO</text>
+<path d="M1165 420 C1105 460 1075 490 1065 530" stroke="#222" stroke-width="6" fill="none"/>
+<rect x="1121" y="438" width="28" height="24" rx="4" fill="#555" transform="rotate(-35 1135 450)"/>
+<rect x="1099" y="468" width="28" height="24" rx="4" fill="#555" transform="rotate(-35 1113 480)"/>
+<rect x="1077" y="498" width="28" height="24" rx="4" fill="#555" transform="rotate(-35 1091 510)"/>
+<text x="1000" y="560" font-size="12">3-4 ferrites de encaixe no coaxial, junto à caixinha</text>
+<text x="1000" y="576" font-size="12">(choke contra corrente na malha).</text>
+<text x="1000" y="596" font-size="12">Pontas do coaxial: no máximo 1 cm sem malha.</text>
+<rect x="40" y="845" width="1320" height="260" rx="8" fill="#fafbfc" stroke="#c9ced6" stroke-width="1.5"/>
+<text x="60" y="873" font-size="13" font-weight="bold">Material (~R$ 40-80)</text>
+<text x="60" y="898" font-size="13">Vareta de alumínio, latão ou cobre de 3 mm (2,5-4 mm também serve; com 4 mm encurte tudo 2 mm).  Gôndola de PVC ou madeira.  Caixinha de passagem pequena, 2 parafusos M3 com terminal olhal.</text>
+<text x="60" y="923" font-size="13">Elementos passados por furos na gôndola, centralizados (metade para cima, metade para baixo), presos com cola epóxi ou abraçadeira.  Coaxial RG-213 / LMR-400 (ou RG-8X se curto) com PL-259 ou N.</text>
+<text x="60" y="948" font-size="13" font-weight="bold">Montagem</text>
+<text x="60" y="973" font-size="13">Elementos na VERTICAL (a repetidora usa polarização vertical: com a Yagi deitada você perderia 20 dB ou mais).  Corte com precisão de 1 mm e meça centro a centro.</text>
+<text x="60" y="998" font-size="13">Nenhum metal na gôndola nem paralelo aos elementos na frente da antena.  Coaxial sai pela gôndola para trás e desce pelo mastro, nunca na frente dos diretores.</text>
+<text x="60" y="1023" font-size="13" font-weight="bold">Ajuste</text>
+<text x="60" y="1048" font-size="13">Normalmente não precisa: o modelo dá ROE abaixo de 1,4 em toda a faixa de 433-446.  Se a ROE passar de 1,5, ajuste só o excitado: ROE menor abaixo da frequência = excitado comprido, encurte 1 mm em cada ponta.</text>
+<text x="60" y="1073" font-size="13">Meça com a antena já no mastro, apontada para Orós, longe de telhado e de outros metais (ao menos 1 m).</text>
+</svg>
