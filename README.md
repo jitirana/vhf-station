@@ -97,6 +97,21 @@ transmitir quanto para receber (4 W numa Yagi equivalem a ~25 W numa plano terra
 - Modelo NEC-2 (`tools/yagi70_nec.py`, precisa de `pip install PyNEC`): ~10,5 dBi, frente/costas
   ~20 dB, ROE abaixo de 1,4 de 433 a 446 MHz. Com o mastro 25 cm atrás do refletor, quase nada muda.
 
+### Fixação da Yagi em PVC
+
+![Fixação da Yagi em PVC](docs/yagi-mount.png)
+
+Tudo em PVC, sem metal na gôndola (~R$ 75, fora as varetas e o coaxial):
+
+- **Gôndola:** eletroduto de PVC rígido 3/4", ~80 cm. Cada elemento atravessa a gôndola por furos de 3 mm
+  bem no centro, é travado com 2 abraçadeiras de nylon pretas em X, e os furos são vedados com silicone.
+- **Excitado:** num condulete 3/4" tipo C, que emenda as duas partes da gôndola. As duas metades entram em
+  2 bornes cortados de uma barra de conectores (sindal), com 10 mm de vão; o vivo vai no borne de cima e a
+  malha no de baixo. Cada metade mede 157 mm da ponta até o vão.
+- **Mastro:** um condulete 3/4" tipo T, 250 mm atrás do refletor. Um toco de eletroduto entra ~10 cm no
+  mastro e é apertado com uma abraçadeira rosca sem fim sobre 2 cortes de serra. Afrouxe para girar no
+  ajuste fino; depois aperte e marque a posição.
+
 ### Como apontar e usar
 
 ![Como apontar a Yagi](docs/yagi-aiming.png)
@@ -119,6 +134,7 @@ python3 tools/lpf2m.py docs/lpf-2m.svg
 python3 tools/vhf.py docs/antenna-2m.svg docs/station-vhf.svg
 python3 tools/uhf.py docs/antenna-70cm.svg docs/station-uhf.svg
 python3 tools/yagi70.py docs/yagi-70cm.svg docs/yagi-aiming.svg
+python3 tools/yagi_mount.py docs/yagi-mount.svg
 ```
 
 Operar em 2 m e 70 cm exige licença de radioamador.
